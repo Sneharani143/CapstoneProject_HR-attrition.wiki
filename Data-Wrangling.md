@@ -17,7 +17,9 @@ The very first step that I performed for my dataset was importing and taking a l
 **Step1:-Importing and reading CSV file**
 
 file_input = 'C:\\Users\\Sneha Rani\\CapstoneProject-LR\\ibm-hr-attrition.csv'
+
 df1 = pd.read_csv(file_input, index_col=None)
+
 df1.head(5) 
  
 Here I am trying to import pandas using the alias 'pd', then we read in our data.Code df1.head(5)shows us the first 5 rows and headers-it gives us an idea what to expect.While loading my dataset, I didn't find any missing value and my dataset is precleaned. But still to double check that my dataset contains any missing value, I verified by using .isnull() method and chained it with .sum()method to get the count of any missing value in my dataframe.
