@@ -24,13 +24,18 @@ df1.head(5)
  
 Here I am trying to import pandas using the alias 'pd', then we read in our data.Code df1.head(5)shows us the first 5 rows and headers-it gives us an idea what to expect.While loading my dataset, I didn't find any missing value and my dataset is precleaned. But still to double check that my dataset contains any missing value, I verified by using .isnull() method and chained it with .sum()method to get the count of any missing value in my dataframe.
 Since I didn't encounter any missing value, there was no such scenario of filling up the missing values. But there are lot of ways for filling up the missing values like below:
-    pad / ffill:-Fill values forward
-    bfill / backfill:-Fill values backward and many more.
+    
+pad / ffill:-Fill values forward
+
+bfill / backfill:-Fill values backward and many more.
  
 **Step2:-Checking the data types/shaping/describing**
-I also have to consider what type of values each of our columns are stored as. We might see in some cases that numbers are imported as text strings making it impossible to perform calculations on them.To check this I use the following command:df1.info()
+
+I also have to consider what type of values each of our columns are stored as. We might see in some cases that numbers are imported as text strings making it impossible to perform calculations on them.To check this I use the following command:
+df1.info()
 This will return a list with the data types in it - the most common types are int, float, datetime and object. An object is often an alias for a string. All Pandas knows is that it can't perform mathematical calculations on an object.
-Next I want to know how many columns and rows are in our dataset. To do that I use .shape like:df1.shape
+Next I want to know how many columns and rows are in our dataset. To do that I use .shape like:
+df1.shape
           I want to see some key stats in my dataframe without delving too deep, mean values, min and max so that we can get a feel of what we're working with. To do that I use the .describe like:df1.describe
 
 **Step3:-Coming to outliers, I haven’t come across any high impact outliers for my dataset till yet.**
