@@ -42,7 +42,7 @@ I want to see some key stats in my dataframe without delving too deep, mean valu
 
 df1.describe
 
-**Step3:- **Coming to outliers, I haven’t come across any high impact outliers for my dataset till yet.
+**Step3**:-Coming to outliers, I haven’t come across any high impact outliers for my dataset till yet.
  
 Finally,after all these stuffs, now my data is ready to deal with some sort of manipulation,filtering and merging/concatenating/joining depending upon requirement.
  
