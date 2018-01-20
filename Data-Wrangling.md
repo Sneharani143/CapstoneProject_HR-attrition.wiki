@@ -8,9 +8,9 @@ Data Visualization
 Data Modeling
  
 Just wanted to write up a short documentation on Data Wrangling steps that I worked on till date for my dataset. This is for my first capstone project (“IBM HR Analytics Employee Attrition & Performance”) that I am writing in form of story. Hope this will be a good one.
- 
-Cleaning data using Pandas and Jupyter notebook
- 
+
+Cleaning data using Pandas and Jupyter notebook.
+
 It's all well and good saying we're going to clean data but do we even know how it's dirty? We need to eyeball that sucker and figure how it looks. It sounds tedious but I believe that this will be really helpful in all my future projects.
 The very first step that I performed for my dataset was importing and taking a look of the data. For this, we need to read our data into pandas and take a look for ourselves.
  
