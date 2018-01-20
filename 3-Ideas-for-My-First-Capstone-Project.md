@@ -1,3 +1,5 @@
+# Created on: 12/22/2017
+
 Hello Springboard Community!
 
 Here is the link to the 3 Capstone projects that I would like to work on.
