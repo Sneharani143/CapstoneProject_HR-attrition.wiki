@@ -1,9 +1,4 @@
-
-
-
-
-
-
+# Created on: 01/19/2018
 **Create a short document (1-2 pages) in your github describing the data wrangling steps that you undertook to clean your capstone project data set. What kind of cleaning steps did you perform? How did you deal with missing values, if any? Were there outliers, and how did you decide to handle them? This document will eventually become part of your milestone report.**
  
 Generally, the data analysis process can be thought about in four parts:
