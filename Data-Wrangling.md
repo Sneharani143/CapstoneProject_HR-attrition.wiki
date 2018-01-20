@@ -31,6 +31,7 @@ I also have to consider what type of values each of our columns are stored as. W
 Next I want to know how many columns and rows are in our dataset. To do that I use .shape like:df1.shape
  
 I want to see some key stats in my dataframe without delving too deep, mean values, min and max so that we can get a feel of what we're working with. To do that I use the .describe like:df1.describe
+
 **Step3:-**Coming to outliers, I haven’t come across any high impact outliers for my dataset till yet.
  
 Finally,after all these stuffs, now my data is ready to deal with some sort of manipulation,filtering and merging/concatenating/joining depending upon requirement.
