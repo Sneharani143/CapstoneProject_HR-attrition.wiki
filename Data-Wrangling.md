@@ -35,8 +35,12 @@ I also have to consider what type of values each of our columns are stored as. W
 df1.info()
 This will return a list with the data types in it - the most common types are int, float, datetime and object. An object is often an alias for a string. All Pandas knows is that it can't perform mathematical calculations on an object.
 Next I want to know how many columns and rows are in our dataset. To do that I use .shape like:
+
 df1.shape
-          I want to see some key stats in my dataframe without delving too deep, mean values, min and max so that we can get a feel of what we're working with. To do that I use the .describe like:df1.describe
+
+          I want to see some key stats in my dataframe without delving too deep, mean values, min and max so that we can get a feel of what we're working with. To do that I use the .describe like:
+
+df1.describe
 
 **Step3:-Coming to outliers, I haven’t come across any high impact outliers for my dataset till yet.**
  
