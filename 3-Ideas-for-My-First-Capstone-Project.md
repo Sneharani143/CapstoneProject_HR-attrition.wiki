@@ -1,4 +1,5 @@
 Hello Springboard Community!
+
 Here is the link to the 3 Capstone projects that I would like to work on.
 Can you please give me some valuable suggestions and inputs for my proposed project plan as your help would be greatly appreciated.
 
