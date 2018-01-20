@@ -22,7 +22,7 @@ df1 = pd.read_csv(file_input, index_col=None)
 
 df1.head(5) 
  
-Here I am trying to import pandas using the alias 'pd', then we read in our data.Code df1.head(5)shows us the first 5 rows and headers-it gives us an idea what to expect.While loading my dataset, I didn't find any missing value and my dataset is precleaned. But still to double check that my dataset contains any missing value, I verified by using .isnull() method and chained it with .sum()method to get the count of any missing value in my dataframe.
+Here I am trying to import pandas using the alias 'pd', then we read in our data.Code df1.head(5) shows us the first 5 rows and headers-it gives us an idea what to expect.While loading my dataset, I didn't find any missing value and my dataset is precleaned. But still to double check that my dataset contains any missing value, I verified by using .isnull() method and chained it with .sum()method to get the count of any missing value in my dataframe.
 Since I didn't encounter any missing value, there was no such scenario of filling up the missing values. But there are lot of ways for filling up the missing values like below:
     
 pad / ffill:-Fill values forward
@@ -38,7 +38,7 @@ Next I want to know how many columns and rows are in our dataset. To do that I u
 
 df1.shape
 
-          I want to see some key stats in my dataframe without delving too deep, mean values, min and max so that we can get a feel of what we're working with. To do that I use the .describe like:
+I want to see some key stats in my dataframe without delving too deep, mean values, min and max so that we can get a feel of what we're working with. To do that I use the .describe like:
 
 df1.describe
 
