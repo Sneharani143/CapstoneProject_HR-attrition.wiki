@@ -15,6 +15,7 @@ It's all well and good saying we're going to clean data but do we even know how 
 The very first step that I performed for my dataset was importing and taking a look of the data. For this, we need to read our data into pandas and take a look for ourselves.
  
 **Step1:-Importing and reading CSV file**
+
 file_input = 'C:\\Users\\Sneha Rani\\CapstoneProject-LR\\ibm-hr-attrition.csv'
 df1 = pd.read_csv(file_input, index_col=None)
 df1.head(5) 
@@ -26,13 +27,11 @@ Since I didn't encounter any missing value, there was no such scenario of fillin
  
 **Step2:-Checking the data types/shaping/describing**
 I also have to consider what type of values each of our columns are stored as. We might see in some cases that numbers are imported as text strings making it impossible to perform calculations on them.To check this I use the following command:df1.info()
- This will return a list with the data types in it - the most common types are int, float, datetime and object. An object is often an alias for a string. All Pandas knows is that it can't perform mathematical calculations on an object.
- 
+This will return a list with the data types in it - the most common types are int, float, datetime and object. An object is often an alias for a string. All Pandas knows is that it can't perform mathematical calculations on an object.
 Next I want to know how many columns and rows are in our dataset. To do that I use .shape like:df1.shape
- 
-I want to see some key stats in my dataframe without delving too deep, mean values, min and max so that we can get a feel of what we're working with. To do that I use the .describe like:df1.describe
+          I want to see some key stats in my dataframe without delving too deep, mean values, min and max so that we can get a feel of what we're working with. To do that I use the .describe like:df1.describe
 
-******Step3:-**Coming to outliers, I haven’t come across any high impact outliers for my dataset till yet.****
+**Step3:-Coming to outliers, I haven’t come across any high impact outliers for my dataset till yet.**
  
 Finally,after all these stuffs, now my data is ready to deal with some sort of manipulation,filtering and merging/concatenating/joining depending upon requirement.
  
