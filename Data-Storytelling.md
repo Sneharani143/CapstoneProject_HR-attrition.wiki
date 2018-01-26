@@ -12,7 +12,7 @@ As if now, I came across with few interesting questions while doing analysis on 
 
 **_What is the count of attrition of each department on the basis of RelationshipSatisfaction?_**
 
-**_Does JobSatisfaction and JobRole impact gradual loss of employees? Are these two features have a common pattern? _**
+**Does JobSatisfaction and JobRole impact gradual loss of employees? Are these two features have a common pattern? **
 
 **Analysis 1:**
 
