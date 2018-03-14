@@ -2,6 +2,7 @@
 **What is the problem you want to solve?**
 
 1)I want to predict the employee attrition based on the listed factors.
+
 2)I also want to derive the top factors for the attrition.
 
 **Who is your client and why do they care about this problem? In other words, what will your client DO or DECIDE based on your analysis that they wouldn’t have otherwise?**
@@ -15,7 +16,9 @@ We are going to use the data present in the link:- https://www.kaggle.com/pavans
 **In brief, outline your approach to solving this problem (knowing that this might change later).**
 
 1)I will build machine learning models which will predict the attrition based on the features.
+
 2)I will derive the relationship between the feature score and attrition.
+
 3)Create actionable suggestions for improving the likelihood of retention.
 
 **What are your deliverables? Typically, this would include code, along with a paper and/or a slide deck.**
