@@ -7,7 +7,7 @@
 
 **Who is your client and why do they care about this problem? In other words, what will your client DO or DECIDE based on your analysis that they wouldn’t have otherwise?**
 
-Our client is IBM and they want to know the factors that lead to employee attrition. A major problem in high employee attrition is its cost to an organization. Client would like to know the contribution of varied factors and analysis to determine which factors contribute the most to employee attrition.
+Our client is IBM and they want to know the factors that lead to employee attrition. A major problem in high employee attrition is its cost to an organization. The client would like to know the contribution of varied factors and analysis to determine which factors contribute the most to employee attrition.
 
 **What data are you going to use for this? How will you acquire this data?**
 
