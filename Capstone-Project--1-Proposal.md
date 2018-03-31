@@ -1,4 +1,4 @@
-# Created on: 01/14/2018
+# Created on 01/14/2018
 **What is the problem you want to solve?**
 
 1) I want to predict the employee attrition based on the listed factors.
@@ -26,5 +26,5 @@ We are going to use the data present in the link:- https://www.kaggle.com/pavans
 My deliverables for this project will be:
 1. Source code for all the above steps.
 2. PPT to explain my project summaries.
-3. Paper explaining my analysis results in the form of story.
+3. The paper explaining my analysis results in the form of a story.
 4. List of common challenges encountered during this project.
